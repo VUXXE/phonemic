@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+build/
+*.keystore
+*.p12
+*.pem
+*.apk
+*.key
+*.jks
+*.idsig

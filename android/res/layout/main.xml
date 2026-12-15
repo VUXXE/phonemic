@@ -1,0 +1,30 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true" android:fillViewport="true"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="26dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView style="@style/Label" android:text="Phonemic" android:textColor="#F4FAF8"
+            android:drawableStart="@drawable/mic" android:drawablePadding="12dp"
+            android:gravity="center_vertical" android:textSize="21sp" android:fontFamily="sans-serif-medium"/>
+        <RadioGroup android:id="@+id/mode" android:layout_marginTop="28dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/usb" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="52dp" android:text="USB" android:textSize="17sp"/>
+            <RadioButton android:id="@+id/wifi" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="52dp" android:text="Wi-Fi" android:textSize="17sp"/>
+        </RadioGroup>
+        <Space android:layout_width="1dp" android:layout_height="16dp" android:layout_weight="1"/>
+        <TextView style="@style/Label" android:id="@+id/status" android:textColor="#F4FAF8"
+            android:textSize="35sp" android:letterSpacing="-0.03" android:fontFamily="sans-serif-medium"/>
+        <io.phonemic.Meter android:id="@+id/meter" android:layout_marginVertical="22dp"
+            android:layout_width="match_parent" android:layout_height="78dp"/>
+        <TextView style="@style/Label" android:id="@+id/info" android:minLines="3"/>
+        <TextView style="@style/Label" android:id="@+id/code" android:layout_marginTop="12dp"
+            android:fontFamily="monospace" android:textColor="#9DF4C9" android:textSize="25sp"/>
+        <Button style="@style/Action" android:id="@+id/approve" android:text="Pair this computer"/>
+        <Space android:layout_width="1dp" android:layout_height="24dp" android:layout_weight="1"/>
+        <Button style="@style/Action" android:id="@+id/start" android:textColor="#101716"/>
+        <Button style="@style/Action" android:id="@+id/forget" android:text="Forget paired computer"/>
+    </LinearLayout>
+</ScrollView>
